@@ -1,0 +1,44 @@
+{"file": "exact.py", "modified_utc": "2026-12-30T00:34:31.171394+00:00", "description": "Critical force integration", "line": 11, "excerpt": "def integral(n, q, z):"}
+{"file": "exact.py", "modified_utc": "2026-12-30T00:34:31.171394+00:00", "description": "Critical force integration", "line": 21, "excerpt": "def table(n):"}
+{"file": "exact.py", "modified_utc": "2026-12-30T00:34:31.171394+00:00", "description": "Critical force integration", "line": 26, "excerpt": "    def visit(j, fac, mark):"}
+{"file": "exact.py", "modified_utc": "2026-12-30T00:34:31.171394+00:00", "description": "Critical force integration", "line": 54, "excerpt": "    assert sum(pmf) == 1 and min(pmf) >= 0"}
+{"file": "exact.py", "modified_utc": "2026-12-30T00:34:31.171394+00:00", "description": "Critical force integration", "line": 58, "excerpt": "def verify(data, expected):"}
+{"file": "normalized.py", "modified_utc": "2026-12-30T00:41:26.183712+00:00", "description": "Conditioning on the maximum", "line": 10, "excerpt": "def weight(n, q, z):"}
+{"file": "normalized.py", "modified_utc": "2026-12-30T00:41:26.183712+00:00", "description": "Conditioning on the maximum", "line": 19, "excerpt": "def table(n):"}
+{"file": "normalized.py", "modified_utc": "2026-12-30T00:41:26.183712+00:00", "description": "Conditioning on the maximum", "line": 25, "excerpt": "    def add(f, p):"}
+{"file": "normalized.py", "modified_utc": "2026-12-30T00:41:26.183712+00:00", "description": "Conditioning on the maximum", "line": 36, "excerpt": "        def visit(f):"}
+{"file": "normalized.py", "modified_utc": "2026-12-30T00:41:26.183712+00:00", "description": "Conditioning on the maximum", "line": 55, "excerpt": "    assert sum(total) == 1"}
+{"file": "normalized.py", "modified_utc": "2026-12-30T00:41:26.183712+00:00", "description": "Conditioning on the maximum", "line": 63, "excerpt": "        assert t == source[str(n)]"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 11, "excerpt": "def failures(u):"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 29, "excerpt": "def ranked(u):"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 53, "excerpt": "        assert a == b"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 56, "excerpt": "assert failures([1, 2]) == (2, [2, 1, 0])"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 57, "excerpt": "assert sum(x * 2 >= 2 for x in [1, 2]) == 2"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 65, "excerpt": "    assert F(pmf[str(n)][-1]) == extreme"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 75, "excerpt": "    assert not k.any()"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 80, "excerpt": "            assert f == N * p"}
+{"file": "audit.py", "modified_utc": "2026-12-30T00:34:31.170394+00:00", "description": "Integer dynamics and frequency tests", "line": 84, "excerpt": "    assert z < 6"}
+{"file": "scales.py", "modified_utc": "2026-12-30T00:34:44.052280+00:00", "description": "One-sided finite means", "line": 23, "excerpt": "            assert before is not None"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 1, "excerpt": "PMFs match for n = 1,...,10"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 2, "excerpt": "1 mean 1 maximum-time probability 1"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 32, "excerpt": "10 max absolute bin residual in binomial std units 2.299"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 33, "excerpt": "n 64 draws 65536 means 1.3713 3.179 standard errors 0.0021 0.0023"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 34, "excerpt": "n 512 draws 16384 means 1.656 3.5562 standard errors 0.0044 0.0051"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 35, "excerpt": "n 4096 draws 8192 means 1.816 3.7679 standard errors 0.0065 0.0076"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 36, "excerpt": "n 32768 draws 2048 means 1.8705 3.8768 standard errors 0.0132 0.015"}
+{"file": "output.txt", "modified_utc": "2026-12-30T00:41:26.457709+00:00", "description": "Reproduction output", "line": 37, "excerpt": "n 262144 draws 512 means 1.9066 3.929 standard errors 0.0251 0.0309"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 22, "excerpt": "       \\log\\Pr(T_n>b_n)=-\\frac{2\\sqrt2}{3}\\ ? \\tag{1}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 37, "excerpt": "**Theorem A.** Jointly in distribution and with convergence of each mean,"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 44, "excerpt": "**Theorem B.** The limiting lifetime satisfies"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 64, "excerpt": "                                                        \\tag{2}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 72, "excerpt": "                                                        \\tag{3}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 80, "excerpt": " -\\operatorname{sgn}(k-k_0)(V_a-a)\\ge c a^2/n,\\qquad a=|k-k_0|, \\tag{4}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 97, "excerpt": " \\Pr(\\max_{1\\le j\\le L} W_j\\le u)\\le A_D (1+u)/\\sqrt L. \\tag{5}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 113, "excerpt": "       \\le A(1+u)^2(1+s)^2 e^{-c s^3}. \\tag{6}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 142, "excerpt": " H_{k-d+1}-H_k\\le ng_k/k < H_{k-d}-H_k. \\tag{7}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 153, "excerpt": " 1\\le A\\sum_{k-d<j\\le k}(1+g_j)^{-1}. \\tag{8}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 204, "excerpt": " \\le \\exp\\{(1/6+o(1))\\lambda^3\\}. \\tag{9}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 219, "excerpt": " \\int_0^U\\left[V-8x^2(2\\phi'-(\\phi')^2)-4\\phi\\right]v^2\\,dy . \\tag{10}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 227, "excerpt": "                         +2\\lambda+C_1 . \\tag{11}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 282, "excerpt": "       =\\lambda^3(s^2/4-1/12)+o(\\lambda^3). \\tag{12}"}
+{"file": "proof.md", "modified_utc": "2026-12-30T00:41:26.124712+00:00", "description": "Mathematical results", "line": 324, "excerpt": " \\int_q^{q+1} c^{n-1-z}\\left(1-\\frac{c}{q+1}\\right)^z dc . \\tag{13}"}

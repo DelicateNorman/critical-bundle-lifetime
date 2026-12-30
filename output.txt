@@ -1,0 +1,37 @@
+PMFs match for n = 1,...,10
+1 mean 1 maximum-time probability 1
+2 mean 2 maximum-time probability 1
+3 mean 25/9 maximum-time probability 7/9
+4 mean 973/288 maximum-time probability 59/144
+5 mean 154467/40000 maximum-time probability 199/1200
+6 mean 41516893/9720000 maximum-time probability 11/200
+7 mean 424001788949/91483862400 maximum-time probability 137/8820
+8 mean 3101656667625391/624529833984000 maximum-time probability 865/225792
+9 mean 142878976305594507913/27093939551207424000 maximum-time probability 10973/13063680
+10 mean 8238141275559117455421079/1481699819206656000000000 maximum-time probability 6773/40824000
+rejected all four corrupt tables
+1 normalized PMF matched 1
+2 normalized PMF matched 1
+3 normalized PMF matched 7/9
+4 normalized PMF matched 59/144
+5 normalized PMF matched 199/1200
+6 normalized PMF matched 11/200
+7 normalized PMF matched 137/8820
+8 normalized PMF matched 865/225792
+9 normalized PMF matched 10973/13063680
+10 normalized PMF matched 6773/40824000
+integer samples 48619 including multiple maximizers 5816
+2 max absolute bin residual in binomial std units 0
+3 max absolute bin residual in binomial std units 0.869
+4 max absolute bin residual in binomial std units 0.675
+5 max absolute bin residual in binomial std units 1.294
+6 max absolute bin residual in binomial std units 1.333
+7 max absolute bin residual in binomial std units 1.838
+8 max absolute bin residual in binomial std units 1.767
+9 max absolute bin residual in binomial std units 2.082
+10 max absolute bin residual in binomial std units 2.299
+n 64 draws 65536 means 1.3713 3.179 standard errors 0.0021 0.0023
+n 512 draws 16384 means 1.656 3.5562 standard errors 0.0044 0.0051
+n 4096 draws 8192 means 1.816 3.7679 standard errors 0.0065 0.0076
+n 32768 draws 2048 means 1.8705 3.8768 standard errors 0.0132 0.015
+n 262144 draws 512 means 1.9066 3.929 standard errors 0.0251 0.0309
